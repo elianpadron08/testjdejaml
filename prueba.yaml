@@ -1,0 +1,7 @@
+on: [push]
+josbs:
+Hols:
+runs-on: ubuntu-latest
+steps:
+- name: hey chicos 
+  run: echo "Hola chicos, bienbenidos al despliegue automatizado"
